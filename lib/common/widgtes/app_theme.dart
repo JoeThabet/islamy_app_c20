@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:islamy_app/common/app_colors.dart';
+import 'package:islamy_app/common/widgtes/app_colors.dart';
 
 class AppTheme {
   static ThemeData appTheme = ThemeData(

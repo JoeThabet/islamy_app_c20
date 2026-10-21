@@ -3,6 +3,7 @@ flutter_native_splash:
   image: lib/common/asstes&fonts/images/App_Icons.png
   color_dark: "#121212"
   android: true
+  web: true
 
   android_12:
     icon_background_color: "#212121"

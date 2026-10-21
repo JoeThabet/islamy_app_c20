@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:islamy_app/common/app_theme.dart';
+import 'package:islamy_app/common/widgtes/app_theme.dart';
 import 'package:islamy_app/common/screens/home_screen.dart';
 
 void main() {
