@@ -769,6 +769,10 @@ class $LibAssetsImagesGen {
   /// File path: lib/assets/images/QuranIcon.svg
   String get quranIcon => 'lib/assets/images/QuranIcon.svg';
 
+  /// File path: lib/assets/images/Sebha (1).png
+  AssetGenImage get sebha1 =>
+      const AssetGenImage('lib/assets/images/Sebha (1).png');
+
   /// File path: lib/assets/images/hadethitembg.png
   AssetGenImage get hadethitembg =>
       const AssetGenImage('lib/assets/images/hadethitembg.png');
@@ -799,6 +803,10 @@ class $LibAssetsImagesGen {
   /// File path: lib/assets/images/quranbackground.svg
   String get quranbackground => 'lib/assets/images/quranbackground.svg';
 
+  /// File path: lib/assets/images/sebhaBackground.png
+  AssetGenImage get sebhaBackground =>
+      const AssetGenImage('lib/assets/images/sebhaBackground.png');
+
   /// File path: lib/assets/images/sura.png
   AssetGenImage get sura => const AssetGenImage('lib/assets/images/sura.png');
 
@@ -821,6 +829,7 @@ class $LibAssetsImagesGen {
     islami,
     mosque011,
     quranIcon,
+    sebha1,
     hadethitembg,
     icHadeth,
     icRadio,
@@ -830,6 +839,7 @@ class $LibAssetsImagesGen {
     islamyStar,
     quranBG,
     quranbackground,
+    sebhaBackground,
     sura,
     suraImage,
     tajMahalAgraIndia11,
