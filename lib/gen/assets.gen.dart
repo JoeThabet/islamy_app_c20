@@ -21,6 +21,9 @@ class $LibGen {
 class $LibAssetsGen {
   const $LibAssetsGen();
 
+  /// Directory path: lib/assets/Hadeeth
+  $LibAssetsHadeethGen get hadeeth => const $LibAssetsHadeethGen();
+
   /// Directory path: lib/assets/Suras
   $LibAssetsSurasGen get suras => const $LibAssetsSurasGen();
 
@@ -29,6 +32,214 @@ class $LibAssetsGen {
 
   /// Directory path: lib/assets/images
   $LibAssetsImagesGen get images => const $LibAssetsImagesGen();
+}
+
+class $LibAssetsHadeethGen {
+  const $LibAssetsHadeethGen();
+
+  /// File path: lib/assets/Hadeeth/h1.txt
+  String get h1 => 'lib/assets/Hadeeth/h1.txt';
+
+  /// File path: lib/assets/Hadeeth/h10.txt
+  String get h10 => 'lib/assets/Hadeeth/h10.txt';
+
+  /// File path: lib/assets/Hadeeth/h11.txt
+  String get h11 => 'lib/assets/Hadeeth/h11.txt';
+
+  /// File path: lib/assets/Hadeeth/h12.txt
+  String get h12 => 'lib/assets/Hadeeth/h12.txt';
+
+  /// File path: lib/assets/Hadeeth/h13.txt
+  String get h13 => 'lib/assets/Hadeeth/h13.txt';
+
+  /// File path: lib/assets/Hadeeth/h14.txt
+  String get h14 => 'lib/assets/Hadeeth/h14.txt';
+
+  /// File path: lib/assets/Hadeeth/h15.txt
+  String get h15 => 'lib/assets/Hadeeth/h15.txt';
+
+  /// File path: lib/assets/Hadeeth/h16.txt
+  String get h16 => 'lib/assets/Hadeeth/h16.txt';
+
+  /// File path: lib/assets/Hadeeth/h17.txt
+  String get h17 => 'lib/assets/Hadeeth/h17.txt';
+
+  /// File path: lib/assets/Hadeeth/h18.txt
+  String get h18 => 'lib/assets/Hadeeth/h18.txt';
+
+  /// File path: lib/assets/Hadeeth/h19.txt
+  String get h19 => 'lib/assets/Hadeeth/h19.txt';
+
+  /// File path: lib/assets/Hadeeth/h2.txt
+  String get h2 => 'lib/assets/Hadeeth/h2.txt';
+
+  /// File path: lib/assets/Hadeeth/h20.txt
+  String get h20 => 'lib/assets/Hadeeth/h20.txt';
+
+  /// File path: lib/assets/Hadeeth/h21.txt
+  String get h21 => 'lib/assets/Hadeeth/h21.txt';
+
+  /// File path: lib/assets/Hadeeth/h22.txt
+  String get h22 => 'lib/assets/Hadeeth/h22.txt';
+
+  /// File path: lib/assets/Hadeeth/h23.txt
+  String get h23 => 'lib/assets/Hadeeth/h23.txt';
+
+  /// File path: lib/assets/Hadeeth/h24.txt
+  String get h24 => 'lib/assets/Hadeeth/h24.txt';
+
+  /// File path: lib/assets/Hadeeth/h25.txt
+  String get h25 => 'lib/assets/Hadeeth/h25.txt';
+
+  /// File path: lib/assets/Hadeeth/h26.txt
+  String get h26 => 'lib/assets/Hadeeth/h26.txt';
+
+  /// File path: lib/assets/Hadeeth/h27.txt
+  String get h27 => 'lib/assets/Hadeeth/h27.txt';
+
+  /// File path: lib/assets/Hadeeth/h28.txt
+  String get h28 => 'lib/assets/Hadeeth/h28.txt';
+
+  /// File path: lib/assets/Hadeeth/h29.txt
+  String get h29 => 'lib/assets/Hadeeth/h29.txt';
+
+  /// File path: lib/assets/Hadeeth/h3.txt
+  String get h3 => 'lib/assets/Hadeeth/h3.txt';
+
+  /// File path: lib/assets/Hadeeth/h30.txt
+  String get h30 => 'lib/assets/Hadeeth/h30.txt';
+
+  /// File path: lib/assets/Hadeeth/h31.txt
+  String get h31 => 'lib/assets/Hadeeth/h31.txt';
+
+  /// File path: lib/assets/Hadeeth/h32.txt
+  String get h32 => 'lib/assets/Hadeeth/h32.txt';
+
+  /// File path: lib/assets/Hadeeth/h33.txt
+  String get h33 => 'lib/assets/Hadeeth/h33.txt';
+
+  /// File path: lib/assets/Hadeeth/h34.txt
+  String get h34 => 'lib/assets/Hadeeth/h34.txt';
+
+  /// File path: lib/assets/Hadeeth/h35.txt
+  String get h35 => 'lib/assets/Hadeeth/h35.txt';
+
+  /// File path: lib/assets/Hadeeth/h36.txt
+  String get h36 => 'lib/assets/Hadeeth/h36.txt';
+
+  /// File path: lib/assets/Hadeeth/h37.txt
+  String get h37 => 'lib/assets/Hadeeth/h37.txt';
+
+  /// File path: lib/assets/Hadeeth/h38.txt
+  String get h38 => 'lib/assets/Hadeeth/h38.txt';
+
+  /// File path: lib/assets/Hadeeth/h39.txt
+  String get h39 => 'lib/assets/Hadeeth/h39.txt';
+
+  /// File path: lib/assets/Hadeeth/h4.txt
+  String get h4 => 'lib/assets/Hadeeth/h4.txt';
+
+  /// File path: lib/assets/Hadeeth/h40.txt
+  String get h40 => 'lib/assets/Hadeeth/h40.txt';
+
+  /// File path: lib/assets/Hadeeth/h41.txt
+  String get h41 => 'lib/assets/Hadeeth/h41.txt';
+
+  /// File path: lib/assets/Hadeeth/h42.txt
+  String get h42 => 'lib/assets/Hadeeth/h42.txt';
+
+  /// File path: lib/assets/Hadeeth/h43.txt
+  String get h43 => 'lib/assets/Hadeeth/h43.txt';
+
+  /// File path: lib/assets/Hadeeth/h44.txt
+  String get h44 => 'lib/assets/Hadeeth/h44.txt';
+
+  /// File path: lib/assets/Hadeeth/h45.txt
+  String get h45 => 'lib/assets/Hadeeth/h45.txt';
+
+  /// File path: lib/assets/Hadeeth/h46.txt
+  String get h46 => 'lib/assets/Hadeeth/h46.txt';
+
+  /// File path: lib/assets/Hadeeth/h47.txt
+  String get h47 => 'lib/assets/Hadeeth/h47.txt';
+
+  /// File path: lib/assets/Hadeeth/h48.txt
+  String get h48 => 'lib/assets/Hadeeth/h48.txt';
+
+  /// File path: lib/assets/Hadeeth/h49.txt
+  String get h49 => 'lib/assets/Hadeeth/h49.txt';
+
+  /// File path: lib/assets/Hadeeth/h5.txt
+  String get h5 => 'lib/assets/Hadeeth/h5.txt';
+
+  /// File path: lib/assets/Hadeeth/h50.txt
+  String get h50 => 'lib/assets/Hadeeth/h50.txt';
+
+  /// File path: lib/assets/Hadeeth/h6.txt
+  String get h6 => 'lib/assets/Hadeeth/h6.txt';
+
+  /// File path: lib/assets/Hadeeth/h7.txt
+  String get h7 => 'lib/assets/Hadeeth/h7.txt';
+
+  /// File path: lib/assets/Hadeeth/h8.txt
+  String get h8 => 'lib/assets/Hadeeth/h8.txt';
+
+  /// File path: lib/assets/Hadeeth/h9.txt
+  String get h9 => 'lib/assets/Hadeeth/h9.txt';
+
+  /// List of all assets
+  List<String> get values => [
+    h1,
+    h10,
+    h11,
+    h12,
+    h13,
+    h14,
+    h15,
+    h16,
+    h17,
+    h18,
+    h19,
+    h2,
+    h20,
+    h21,
+    h22,
+    h23,
+    h24,
+    h25,
+    h26,
+    h27,
+    h28,
+    h29,
+    h3,
+    h30,
+    h31,
+    h32,
+    h33,
+    h34,
+    h35,
+    h36,
+    h37,
+    h38,
+    h39,
+    h4,
+    h40,
+    h41,
+    h42,
+    h43,
+    h44,
+    h45,
+    h46,
+    h47,
+    h48,
+    h49,
+    h5,
+    h50,
+    h6,
+    h7,
+    h8,
+    h9,
+  ];
 }
 
 class $LibAssetsSurasGen {
@@ -505,8 +716,19 @@ class $LibAssetsFontsGen {
   /// File path: lib/assets/fonts/Janna LT Bold (1).ttf
   String get jannaLTBold1 => 'lib/assets/fonts/Janna LT Bold (1).ttf';
 
+  /// File path: lib/assets/fonts/KamaliRegular-pg81r.ttf
+  String get kamaliRegularPg81r => 'lib/assets/fonts/KamaliRegular-pg81r.ttf';
+
+  /// File path: lib/assets/fonts/KamaliRegular-xR725.otf
+  String get kamaliRegularXR725 => 'lib/assets/fonts/KamaliRegular-xR725.otf';
+
   /// List of all assets
-  List<String> get values => [arbFONTSJannaLTRegular, jannaLTBold1];
+  List<String> get values => [
+    arbFONTSJannaLTRegular,
+    jannaLTBold1,
+    kamaliRegularPg81r,
+    kamaliRegularXR725,
+  ];
 }
 
 class $LibAssetsImagesGen {
@@ -515,6 +737,26 @@ class $LibAssetsImagesGen {
   /// File path: lib/assets/images/App_Icons.png
   AssetGenImage get appIcons =>
       const AssetGenImage('lib/assets/images/App_Icons.png');
+
+  /// File path: lib/assets/images/Frame 3 (1).png
+  AssetGenImage get frame31 =>
+      const AssetGenImage('lib/assets/images/Frame 3 (1).png');
+
+  /// File path: lib/assets/images/Frame 3 (2).png
+  AssetGenImage get frame32 =>
+      const AssetGenImage('lib/assets/images/Frame 3 (2).png');
+
+  /// File path: lib/assets/images/Frame 3 (3).png
+  AssetGenImage get frame33 =>
+      const AssetGenImage('lib/assets/images/Frame 3 (3).png');
+
+  /// File path: lib/assets/images/Frame 3 (4).png
+  AssetGenImage get frame34 =>
+      const AssetGenImage('lib/assets/images/Frame 3 (4).png');
+
+  /// File path: lib/assets/images/Frame 3.png
+  AssetGenImage get frame3 =>
+      const AssetGenImage('lib/assets/images/Frame 3.png');
 
   /// File path: lib/assets/images/Islami.png
   AssetGenImage get islami =>
@@ -571,6 +813,11 @@ class $LibAssetsImagesGen {
   /// List of all assets
   List<dynamic> get values => [
     appIcons,
+    frame31,
+    frame32,
+    frame33,
+    frame34,
+    frame3,
     islami,
     mosque011,
     quranIcon,
