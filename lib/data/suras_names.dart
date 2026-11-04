@@ -1,4 +1,4 @@
-class SurasNames{
+class SurasData{
   static List<String> arabicAuranSuras = [
     "الفاتحه",
     "البقرة",

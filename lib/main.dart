@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:islamy_app/Tabs/quran_tab/sura_details_screen.dart';
 import 'package:islamy_app/common/widgtes/app_theme.dart';
 import 'package:islamy_app/common/screens/home_screen.dart';
 
@@ -15,6 +16,8 @@ class Islamy extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       theme: AppTheme.appTheme,
       home: HomeScreen(),
+      routes: {SuraDetailsScreen.routeName: (_) => SuraDetailsScreen(),
+      HomeScreen.routeName :(_) => HomeScreen()},
     );
   }
 }

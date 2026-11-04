@@ -10,6 +10,7 @@ import 'package:islamy_app/gen/assets.gen.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
+  static const String routeName = '/HomeScreen';
 
   @override
   State<HomeScreen> createState() => _HomeScreenState();
@@ -17,7 +18,13 @@ class HomeScreen extends StatefulWidget {
 
 class _HomeScreenState extends State<HomeScreen> {
   int index = 0;
-  List<Widget>tabs=[QuranTab(),HadethTab(),SebhaTab(),RadioTab(),TimeTab()];
+  List<Widget> tabs = [
+    QuranTab(),
+    HadethTab(),
+    SebhaTab(),
+    RadioTab(),
+    TimeTab(),
+  ];
   @override
   Widget build(BuildContext context) {
     return Scaffold(
