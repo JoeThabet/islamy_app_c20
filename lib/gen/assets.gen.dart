@@ -769,9 +769,29 @@ class $LibAssetsImagesGen {
   /// File path: lib/assets/images/QuranIcon.svg
   String get quranIcon => 'lib/assets/images/QuranIcon.svg';
 
+  /// File path: lib/assets/images/Rectangle 132.png
+  AssetGenImage get rectangle132 =>
+      const AssetGenImage('lib/assets/images/Rectangle 132.png');
+
+  /// File path: lib/assets/images/Rectangle 137.png
+  AssetGenImage get rectangle137 =>
+      const AssetGenImage('lib/assets/images/Rectangle 137.png');
+
   /// File path: lib/assets/images/Sebha (1).png
   AssetGenImage get sebha1 =>
       const AssetGenImage('lib/assets/images/Sebha (1).png');
+
+  /// File path: lib/assets/images/audioInterface.png
+  AssetGenImage get audioInterface =>
+      const AssetGenImage('lib/assets/images/audioInterface.png');
+
+  /// File path: lib/assets/images/bell-icon 1.png
+  AssetGenImage get bellIcon1 =>
+      const AssetGenImage('lib/assets/images/bell-icon 1.png');
+
+  /// File path: lib/assets/images/comment-bubble-icon 1.png
+  AssetGenImage get commentBubbleIcon1 =>
+      const AssetGenImage('lib/assets/images/comment-bubble-icon 1.png');
 
   /// File path: lib/assets/images/hadethitembg.png
   AssetGenImage get hadethitembg =>
@@ -803,6 +823,14 @@ class $LibAssetsImagesGen {
   /// File path: lib/assets/images/quranbackground.svg
   String get quranbackground => 'lib/assets/images/quranbackground.svg';
 
+  /// File path: lib/assets/images/radioBg.png
+  AssetGenImage get radioBg =>
+      const AssetGenImage('lib/assets/images/radioBg.png');
+
+  /// File path: lib/assets/images/recitersInterface.png
+  AssetGenImage get recitersInterface =>
+      const AssetGenImage('lib/assets/images/recitersInterface.png');
+
   /// File path: lib/assets/images/sebhaBackground.png
   AssetGenImage get sebhaBackground =>
       const AssetGenImage('lib/assets/images/sebhaBackground.png');
@@ -818,6 +846,10 @@ class $LibAssetsImagesGen {
   AssetGenImage get tajMahalAgraIndia11 =>
       const AssetGenImage('lib/assets/images/taj-mahal-agra-india 1 (1).png');
 
+  /// File path: lib/assets/images/timeBg.png
+  AssetGenImage get timeBg =>
+      const AssetGenImage('lib/assets/images/timeBg.png');
+
   /// List of all assets
   List<dynamic> get values => [
     appIcons,
@@ -829,7 +861,12 @@ class $LibAssetsImagesGen {
     islami,
     mosque011,
     quranIcon,
+    rectangle132,
+    rectangle137,
     sebha1,
+    audioInterface,
+    bellIcon1,
+    commentBubbleIcon1,
     hadethitembg,
     icHadeth,
     icRadio,
@@ -839,10 +876,13 @@ class $LibAssetsImagesGen {
     islamyStar,
     quranBG,
     quranbackground,
+    radioBg,
+    recitersInterface,
     sebhaBackground,
     sura,
     suraImage,
     tajMahalAgraIndia11,
+    timeBg,
   ];
 }
 

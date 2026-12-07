@@ -24,7 +24,8 @@ class _QuranTabState extends State<QuranTab> {
     return Stack(
       fit: StackFit.expand,
       children: [
-        TabbgWidget(imagePtah: Assets.lib.assets.images.quranIcon),
+        Image.asset(Assets.lib.assets.images.quranBG.path),
+        const TabbgWidget(),
         SafeArea(
           child: Padding(
             padding: const EdgeInsets.all(20),

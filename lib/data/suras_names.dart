@@ -231,6 +231,7 @@ class SurasData{
     "Al-Falaq",
     "An-Nas"
   ];
+  // ignore: non_constant_identifier_names
   static List<String> AyaNumber = [
     '7',
     '286',

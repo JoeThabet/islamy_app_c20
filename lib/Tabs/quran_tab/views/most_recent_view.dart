@@ -3,6 +3,7 @@ import 'package:islamy_app/common/widgtes/app_colors.dart';
 import 'package:islamy_app/gen/assets.gen.dart';
 import 'package:islamy_app/models/sura_model.dart';
 
+// ignore: must_be_immutable
 class MostRecentView extends StatelessWidget {
   List<int> mostReacent = [];
   MostRecentView({super.key, required this.mostReacent});

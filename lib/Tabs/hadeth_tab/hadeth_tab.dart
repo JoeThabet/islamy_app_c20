@@ -13,13 +13,30 @@ class HadethTab extends StatefulWidget {
   State<HadethTab> createState() => _HadethTabState();
 }
 
-final List<HadethModel> ahadeth = [];
-bool isLoading = true;
-
 class _HadethTabState extends State<HadethTab> {
+  final List<HadethModel> ahadeth = [];
+  bool isLoading = true;
+
+  @override
+  void initState() {
+    super.initState();
+    loadHadethContent();
+  }
+
+  Future<void> loadHadethContent() async {
+    for (int i = 1; i <= 50; i++) {
+      String hadeth = await rootBundle.loadString('lib/assets/Hadeeth/h$i.txt');
+      List<String> lines = hadeth.trim().split('\n');
+      ahadeth.add(HadethModel(hadethName: lines[0], content: lines.sublist(1)));
+    }
+    if (!mounted) return;
+    setState(() {
+      isLoading = false;
+    });
+  }
+
   @override
   Widget build(BuildContext context) {
-    if (ahadeth.isEmpty) loadHadethContent();
     return Stack(
       fit: StackFit.expand,
       children: [
@@ -28,76 +45,29 @@ class _HadethTabState extends State<HadethTab> {
         ),
         SafeArea(
           child: Column(
-            crossAxisAlignment: CrossAxisAlignment.center,
             children: [
-              Image(image: AssetImage(Assets.lib.assets.images.imgHeader.path)),
-              SizedBox(height: 55),
+              Image.asset(Assets.lib.assets.images.imgHeader.path),
+              const SizedBox(height: 55),
               if (isLoading)
-                CircularProgressIndicator()
+                const CircularProgressIndicator()
               else
                 Expanded(
                   child: LayoutBuilder(
-                    builder: (context, BoxConstraints constraints) {
+                    builder: (context, constraints) {
                       return CarouselSlider.builder(
                         itemCount: ahadeth.length,
                         options: CarouselOptions(
                           height: constraints.maxHeight,
-                          // autoPlay: true,
                           aspectRatio: 2.0,
                           enlargeCenterPage: true,
                         ),
-                        itemBuilder: (context, index, realIndex) => Card(
-                          shape: RoundedRectangleBorder(
-                            borderRadius: BorderRadiusGeometry.circular(20),
-                          ),
-                          color: Appcolors.goldColor,
-                          child: Padding(
-                            padding: const EdgeInsets.only(top: 10),
-                            child: Stack(
-                              fit: StackFit.expand,
-                              children: [
-                                Image.asset(
-                                  Assets.lib.assets.images.hadethitembg.path,
-                                ),
-                                Column(
-                                  children: [
-                                    Text(
-                                      ahadeth[index].hadethName,
-                                      style: TextStyle(
-                                        color: Appcolors.blackColor,
-                                        fontSize: 20,
-                                      ),
-                                    ),
-                                    Text(
-                                      textDirection: TextDirection.rtl,
-                                      ahadeth[index].content.join("\n"),
-                                      style: TextStyle(
-                                        color: Appcolors.blackColor,
-                                        fontSize: 25,
-                                      ),
-                                    ),
-                                  ],
-                                ),
-                              ],
-                            ),
-                          ),
-                        ),
+                        itemBuilder: (context, index, realIndex) =>
+                            buildCard(ahadeth[index]),
                       );
                     },
                   ),
                 ),
-              // Expanded(
-              //   child: PageView.builder(
-              //     controller: PageController(
-              //       viewportFraction: 300 / 430,
-              //       initialPage: 3,
-              //     ),
-              //     scrollDirection: Axis.horizontal,
-              //     itemCount: 20,
-              //     itemBuilder: (context, index) {},
-              //   ),
-              // ),
-              SizedBox(height: 20),
+              const SizedBox(height: 20),
             ],
           ),
         ),
@@ -105,20 +75,52 @@ class _HadethTabState extends State<HadethTab> {
     );
   }
 
-  Future<void> loadHadethContent() async {
-    for (int i = 1; i <= 50; i++) {
-      String hadeth = await rootBundle.loadString('lib/assets/$i.txt');
-      hadeth = hadeth.trim();
-      List<String> splittedhadeth = hadeth.split('\n') ;
-      ahadeth.add(
-        HadethModel(
-          hadethName: splittedhadeth[0],
-          content: splittedhadeth.sublist(1),
+Widget buildCard(HadethModel hadeth) {
+  return Card(
+    shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(20)),
+    color: Appcolors.goldColor,
+    clipBehavior: Clip.antiAlias,
+    child: Stack(
+      fit: StackFit.expand,
+      children: [
+        Image.asset(
+          Assets.lib.assets.images.hadethitembg.path,
+          fit: BoxFit.fill,
         ),
-      );
-    }
-    setState(() {
-      isLoading = true;
-    });
-  }
+        Padding(
+          padding: const EdgeInsets.fromLTRB(16, 24, 16, 16),
+          child: Column(
+            children: [
+              Text(
+                hadeth.hadethName,
+                textAlign: TextAlign.center,
+                style: TextStyle(
+                  color: Appcolors.blackColor,
+                  fontSize: 20,
+                  fontWeight: FontWeight.bold,
+                ),
+              ),
+              const SizedBox(height: 12),
+              Expanded(
+                child: SingleChildScrollView(
+                  child: Text(
+                    hadeth.content.join('\n'),
+                    textDirection: TextDirection.rtl,
+                    textAlign: TextAlign.center,
+                    style: TextStyle(
+                      color: Appcolors.blackColor,
+                      fontSize: 14,
+                      fontWeight: FontWeight.w600,
+                      height: 1.8,
+                    ),
+                  ),
+                ),
+              ),
+            ],
+          ),
+        ),
+      ],
+    ),
+  );
+}
 }
